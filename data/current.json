@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
-  "measured_at": "2026-11-30T02:39:23Z",
-  "updated_at": "2026-11-30T02:39:23Z",
+  "measured_at": "2026-11-30T12:25:53Z",
+  "updated_at": "2026-11-30T12:25:53Z",
   "status": "ok",
   "sensors": [
     {
@@ -10,12 +10,12 @@
       "role": "indoor",
       "status": "ok",
       "error_code": null,
-      "temperature_c": 19.3,
+      "temperature_c": 20.1,
       "relative_humidity_percent": 50.0,
-      "dew_point_c": 8.6,
-      "absolute_humidity_g_m3": 8.27,
+      "dew_point_c": 9.3,
+      "absolute_humidity_g_m3": 8.67,
       "soil_moisture_percent": null,
-      "air_pressure_hpa": 960.3,
+      "air_pressure_hpa": 961.2,
       "battery_percent": null
     },
     {
@@ -24,10 +24,10 @@
       "role": "outdoor",
       "status": "ok",
       "error_code": null,
-      "temperature_c": 0.6,
-      "relative_humidity_percent": 96.0,
-      "dew_point_c": 0.0,
-      "absolute_humidity_g_m3": 4.85,
+      "temperature_c": 4.1,
+      "relative_humidity_percent": 92.0,
+      "dew_point_c": 2.9,
+      "absolute_humidity_g_m3": 5.89,
       "soil_moisture_percent": null,
       "air_pressure_hpa": null,
       "battery_percent": "0"
@@ -36,18 +36,18 @@
   "indicators": {
     "mold_risk": {
       "level": "green",
-      "wall_temperature_c": 13.7,
+      "wall_temperature_c": 15.3,
       "insulation_factor": 0.3,
-      "indoor_dew_point_c": 8.6
+      "indoor_dew_point_c": 9.3
     },
     "ventilation": {
       "recommended": true,
-      "indoor_absolute_humidity_g_m3": 8.27,
-      "outdoor_absolute_humidity_g_m3": 4.85
+      "indoor_absolute_humidity_g_m3": 8.67,
+      "outdoor_absolute_humidity_g_m3": 5.89
     },
     "dry_air_warning": {
       "active": false,
-      "outdoor_absolute_humidity_g_m3": 4.85
+      "outdoor_absolute_humidity_g_m3": 5.89
     }
   }
 }
