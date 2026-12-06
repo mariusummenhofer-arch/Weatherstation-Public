@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-06",
+  "measurements": [
+    {
+      "schema_version": 4,
+      "measured_at": "2026-12-06T00:30:58Z",
+      "updated_at": "2026-12-06T00:30:58Z",
+      "status": "ok",
+      "sensors": [
+        {
+          "key": "indoor",
+          "name": "Innensensor",
+          "role": "indoor",
+          "status": "ok",
+          "error_code": null,
+          "temperature_c": 18.7,
+          "relative_humidity_percent": 47.0,
+          "dew_point_c": 7.2,
+          "absolute_humidity_g_m3": 7.51,
+          "soil_moisture_percent": null,
+          "air_pressure_hpa": 965.7,
+          "battery_percent": null
+        },
+        {
+          "key": "garden_outdoor",
+          "name": "Außensensor (Kanal 1)",
+          "role": "outdoor",
+          "status": "ok",
+          "error_code": null,
+          "temperature_c": -3.2,
+          "relative_humidity_percent": 93.0,
+          "dew_point_c": -4.2,
+          "absolute_humidity_g_m3": 3.61,
+          "soil_moisture_percent": null,
+          "air_pressure_hpa": null,
+          "battery_percent": "0"
+        }
+      ],
+      "indicators": {
+        "mold_risk": {
+          "level": "green",
+          "wall_temperature_c": 12.1,
+          "insulation_factor": 0.3,
+          "indoor_dew_point_c": 7.2
+        },
+        "ventilation": {
+          "recommended": true,
+          "indoor_absolute_humidity_g_m3": 7.51,
+          "outdoor_absolute_humidity_g_m3": 3.61
+        },
+        "dry_air_warning": {
+          "active": false,
+          "outdoor_absolute_humidity_g_m3": 3.61
+        }
+      }
+    }
+  ]
+}
